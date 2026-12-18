@@ -16,6 +16,8 @@ import sisterJeansSelfie from "../../image/didir deua jeans.jpeg";
 import homeLakshmiPuja from "../../image/barir lakhmi pujo .jpeg";
 import sheetMaskSelfie from "../../image/after sheet mask.jpeg";
 import weddingMehendi from "../../image/biyer ses e mehendi keu valobase na unake tai color aseni.jpeg";
+import tensedScreen from "../../image/tensed screen.jpeg";
+import sukoonMila from "../../image/sukoon mila after getting flower.jpeg";
 
 export const content = {
   herName: "Mona",
@@ -129,6 +131,8 @@ export const content = {
     { image: sisterJeansSelfie, alt: "A full-length mirror selfie wearing jeans", caption: "দিদির দেওয়া জিন্সটা পরে দেখেছিলে—ছবিটা আমার বেশ পছন্দ।", position: "center 35%", fit: "contain" },
     { image: homeLakshmiPuja, alt: "Mona dressed for Lakshmi Puja at home", caption: "বাড়ির লক্ষ্মীপুজোর সাজ।", position: "center 35%" },
     { image: sheetMaskSelfie, alt: "A selfie wearing a sheet mask after skincare", caption: "শিট মাস্কের পরের এই ছবিটা—এখনও বেশ মজার লাগে।", position: "center 42%" },
-    { image: weddingMehendi, alt: "A close-up of henna designs on a hand after a wedding", caption: "বিয়ের শেষে মেহেন্দি—আর রং না ওঠার সেই মজার অভিযোগটা।", position: "center" }
+    { image: weddingMehendi, alt: "A close-up of henna designs on a hand after a wedding", caption: "বিয়ের শেষে মেহেন্দি—আর রং না ওঠার সেই মজার অভিযোগটা।", position: "center" },
+    { image: tensedScreen, alt: "A close-up moment with a hand near the face", caption: "তensed screen, এক ম ressemblait মোমেন্ট।", position: "center 40%" },
+    { image: sukoonMila, alt: "A selfie after receiving flowers, soft and relaxed", caption: "সুকুন মিলা after getting flower—এক নরম লাগే ছবি।", position: "center 38%" }
   ]
 };

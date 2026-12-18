@@ -55,7 +55,7 @@ const roseCore = Array.from({ length: 56 }, (_, dot) => {
 export function Loader() {
   const [visible, setVisible] = useState(true);
   useEffect(() => {
-    const timer = window.setTimeout(() => setVisible(false), 1550);
+    const timer = window.setTimeout(() => setVisible(false), 900);
     return () => window.clearTimeout(timer);
   }, []);
   return <AnimatePresence>{visible && <motion.div className="loader" initial={{ opacity: 1 }} exit={{ opacity: 0 }} transition={{ duration: 0.55 }}>
